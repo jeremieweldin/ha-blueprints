@@ -68,12 +68,12 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) on [the|our|my] calendar [for] today"
-        - "(what's|what is|whats) [going] on today"
-        - "(what's|what is|whats) happening today"
-        - "what do (we|I) have [going on] today"
-        - "(do|are) (we|I) have [any] (events|plans) today"
-        - "are there any events today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) on [the|our|my] calendar [for] today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) [going] on today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) happening today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what do (we|I) have [going on] today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (do|are) (we|I) have [any] (events|plans) today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] are there any events today"
     tomorrow_trigger:
       name: Tomorrow trigger sentences
       selector:
@@ -81,12 +81,12 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) on [the|our|my] calendar [for] tomorrow"
-        - "(what's|what is|whats) [going] on tomorrow"
-        - "(what's|what is|whats) happening tomorrow"
-        - "what do (we|I) have [going on] tomorrow"
-        - "(do|are) (we|I) have [any] (events|plans) tomorrow"
-        - "are there any events tomorrow"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) on [the|our|my] calendar [for] tomorrow"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) [going] on tomorrow"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) happening tomorrow"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what do (we|I) have [going on] tomorrow"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (do|are) (we|I) have [any] (events|plans) tomorrow"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] are there any events tomorrow"
     upcoming_trigger:
       name: Coming-up trigger sentences
       selector:
@@ -94,11 +94,11 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) coming up [on the calendar]"
-        - "(what's|what is|whats) on [the|our|my] calendar [this week]"
-        - "what are the upcoming events"
-        - "(what's|what is|whats) happening this week"
-        - "are there any upcoming events"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) coming up [on the calendar]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) on [the|our|my] calendar [this week]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what are the upcoming events"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) happening this week"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] are there any upcoming events"
 
 triggers:
   - id: today

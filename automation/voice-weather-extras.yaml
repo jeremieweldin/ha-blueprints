@@ -76,10 +76,10 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) the pressure"
-        - "(what's|what is|whats) the barometric pressure"
-        - "barometric pressure"
-        - "pressure"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the pressure"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the barometric pressure"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] barometric pressure"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] pressure"
     humidity_trigger:
       name: Humidity sentences
       selector:
@@ -87,9 +87,9 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) the humidity"
-        - "how humid is it"
-        - "humidity"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the humidity"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] how humid is it"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] humidity"
     dew_point_trigger:
       name: Dew point sentences
       selector:
@@ -97,8 +97,8 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) the dew point"
-        - "dew point"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the dew point"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] dew point"
     sunrise_trigger:
       name: Sunrise sentences
       description: Include "tomorrow" as an option to let people ask about tomorrow.
@@ -107,10 +107,10 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "when does the sun rise [today|tomorrow]"
-        - "when is sunrise [tomorrow]"
-        - "what time is sunrise [tomorrow]"
-        - "what time does the sun rise [today|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] when does the sun rise [today|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] when is sunrise [tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what time is sunrise [tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what time does the sun rise [today|tomorrow]"
     sunset_trigger:
       name: Sunset sentences
       description: Include "tomorrow" as an option to let people ask about tomorrow.
@@ -119,11 +119,11 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "when does the sun set [today|tonight|tomorrow]"
-        - "when is sunset [tonight|tomorrow]"
-        - "what time is sunset [tonight|tomorrow]"
-        - "what time does the sun set [today|tonight|tomorrow]"
-        - "(what's|what is|whats) [the] sunset [tonight]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] when does the sun set [today|tonight|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] when is sunset [tonight|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what time is sunset [tonight|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what time does the sun set [today|tonight|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) [the] sunset [tonight]"
     rain_trigger:
       name: Rain sentences
       description: Include "tomorrow" as an option to let people ask about tomorrow.
@@ -132,10 +132,10 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "is it going to rain [today|tomorrow]"
-        - "will it rain [today|tomorrow]"
-        - "chance of rain [today|tomorrow]"
-        - "(what's|what is|whats) the chance of rain [today|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] is it going to rain [today|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] will it rain [today|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] chance of rain [today|tomorrow]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the chance of rain [today|tomorrow]"
     week_trigger:
       name: Weekly forecast sentences
       selector:
@@ -143,11 +143,11 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) the forecast [for] [this week|this weekend|the week]"
-        - "(what's|what is|whats) the weekly forecast"
-        - "weekly forecast"
-        - "forecast for the week"
-        - "(what's|what is|whats) the forecast"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the forecast [for] [this week|this weekend|the week]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the weekly forecast"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] weekly forecast"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] forecast for the week"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the forecast"
 
 triggers:
   - id: pressure

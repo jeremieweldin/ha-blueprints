@@ -62,11 +62,11 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "how many {to_unit} (are|is) in {0..10000:amount} {from_unit}"
-        - "how many {to_unit} in {0..10000:amount} {from_unit}"
-        - "convert {0..10000:amount} {from_unit} to {to_unit}"
-        - "what is {0..10000:amount} {from_unit} in {to_unit}"
-        - "what's {0..10000:amount} {from_unit} in {to_unit}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] how many {to_unit} (are|is) in {0..10000:amount} {from_unit}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] how many {to_unit} in {0..10000:amount} {from_unit}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] convert {0..10000:amount} {from_unit} to {to_unit}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what is {0..10000:amount} {from_unit} in {to_unit}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what's {0..10000:amount} {from_unit} in {to_unit}"
     unit_map:
       name: Unit name synonyms
       description: >-

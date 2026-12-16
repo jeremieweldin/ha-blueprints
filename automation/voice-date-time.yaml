@@ -61,12 +61,12 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) today"
-        - "(what's|what is|whats) today[']s date"
-        - "(what's|what is|whats) the date [today]"
-        - "what day is it [today]"
-        - "tell me the date"
-        - "tell me today[']s date"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) today"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) today[']s date"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the date [today]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what day is it [today]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] tell me the date"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] tell me today[']s date"
     time_trigger:
       name: Time trigger sentences
       selector:
@@ -74,10 +74,10 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "what time is it [right now]"
-        - "(what's|what is|whats) the time"
-        - "do you have the time"
-        - "tell me the time"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what time is it [right now]"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the time"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] do you have the time"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] tell me the time"
     combined_trigger:
       name: Date + time trigger sentences
       selector:
@@ -85,9 +85,9 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "(what's|what is|whats) the date and time"
-        - "tell me the date and time"
-        - "what day and time is it"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] (what's|what is|whats) the date and time"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] tell me the date and time"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] what day and time is it"
     announce_holidays:
       name: Announce US holidays
       description: >-

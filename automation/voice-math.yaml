@@ -70,7 +70,7 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "[(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (plus|added to) {rest}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] [(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (plus|added to) {rest}"
     minus_trigger:
       name: Subtraction trigger sentences
       description: Same rules as the addition sentences above.
@@ -79,7 +79,7 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "[(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (minus|subtract) {rest}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] [(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (minus|subtract) {rest}"
     times_trigger:
       name: Multiplication trigger sentences
       description: Same rules as the addition sentences above.
@@ -88,7 +88,7 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "[(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (times|multiplied by) {rest}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] [(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (times|multiplied by) {rest}"
     divide_trigger:
       name: Division trigger sentences
       description: Same rules as the addition sentences above.
@@ -97,7 +97,7 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "[(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (divided by|over) {rest}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] [(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} (divided by|over) {rest}"
     percent_trigger:
       name: Percentage trigger sentences
       description: >-
@@ -108,8 +108,8 @@ blueprint:
           multiline: false
           multiple: true
       default:
-        - "[(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} percent of {rest}"
-        - "[(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1}% of {rest}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] [(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1} percent of {rest}"
+        - "[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] [(what is|what's|whats|calculate|compute|how much is|work out) ]{0..10000:num1}% of {rest}"
     divide_by_zero_response:
       name: Divide-by-zero response
       description: Spoken back when an expression divides by zero.

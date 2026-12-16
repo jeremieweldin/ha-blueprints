@@ -135,6 +135,14 @@ customize any trigger sentence input, keep it to plain words, `[optional]`
 brackets, `(option one|option two)` alternatives, and `{0..100:name}`
 numeric ranges. Avoid embedding punctuation mid-word.
 
+Every default sentence starts with an optional filler word,
+`[so|to|it's|its|it is|uh|um|and|okay|ok|hey|now] `, so "so what's the
+pressure" still matches. Some voice satellites (an EchoMuse on the "Alexa"
+wake word, for one) hear the tail of the wake word as a stray "So" or "to"
+before the command; without the filler the sentence trigger misses and Home
+Assistant's built-in intents answer instead. Keep the prefix on any sentence
+you add.
+
 ## Tests
 
 The math and unit-conversion blueprints have automated tests under
